@@ -1,0 +1,31 @@
+{
+  "name": "ai-studio-trainer",
+  "version": "1.0.0",
+  "description": "AI Studio Trainer - 交互式 Gemini API 学习平台",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build": "node scripts/build.js",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "start:backend": "cd backend && npm start",
+    "preview:frontend": "cd frontend && npm run preview",
+    "verify": "node scripts/verify-setup.js",
+    "setup": "node scripts/setup.js"
+  },
+  "keywords": [
+    "gemini",
+    "ai",
+    "react",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
